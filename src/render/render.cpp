@@ -7754,7 +7754,8 @@ void RenderModeInternal(const ModeConfig* modeToRender, const GLState& s, int cu
         s_topPrevLeftDown = topLeftDown;
         const bool wasCursorOverPopup = s_cursorOverSelectionPopup;
         s_cursorOverSelectionPopup = false;
-        if (freshTopPress && ImGui::GetIO().WantCaptureMouse && !wasCursorOverPopup && !InteractiveCreateActive()) {
+        if (freshTopPress && ImGui::GetCurrentContext() && ImGui::GetIO().WantCaptureMouse && !wasCursorOverPopup &&
+            !InteractiveCreateActive()) {
             DeselectAllOverlays();
         }
 

@@ -10,7 +10,7 @@ set(CMAKE_OBJCXX_STANDARD_REQUIRED ON)
 
 # Raise MACSCREEN_RELEASE for every release; the release tag is v${MACSCREEN_VERSION}.
 # The updater compares it with the latest GitHub release.
-set(MACSCREEN_RELEASE 4)
+set(MACSCREEN_RELEASE 5)
 set(MACSCREEN_VERSION "${TOOLSCREEN_VERSION}-macos.${MACSCREEN_RELEASE}")
 
 set(TOOLSCREEN_MACOS_DIR "${CMAKE_CURRENT_SOURCE_DIR}/src/platform/macos")

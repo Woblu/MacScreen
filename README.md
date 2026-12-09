@@ -63,7 +63,13 @@ Double-click the installer `.jar` in the instance folder and select **Uninstall*
 
 ## Reporting problems
 
-Report problems with the macOS port in this repository's issues, not in the Toolscreen Discord.
+Report problems with the macOS port in this repository's issues, not in the Toolscreen Discord. Include:
+
+- The MacScreen version (the title of the settings window)
+- What you did right before the problem, and whether it happens every time
+- `~/.config/toolscreen/logs/latest.log` (in Finder, press <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> and paste the path)
+- The game log: in Prism Launcher, open the instance's **Minecraft Log** and click **Upload**
+- If the game crashed: the newest `hs_err_pid*.log` in the instance's `minecraft` folder
 
 ## Building
 
