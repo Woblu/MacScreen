@@ -24,6 +24,7 @@ The settings, config files and in-game interface are the same as Toolscreen on W
 
 - Minecraft 26.2 and newer are not supported.
 - The Windows mouse speed setting has no effect.
+- The key repeat settings have no effect.
 - Window overlays need the Screen Recording permission (macOS asks the first time).
 - The virtual camera sends to OBS's virtual camera. Start OBS's virtual camera once first so macOS installs it.
 
@@ -44,9 +45,9 @@ The settings, config files and in-game interface are the same as Toolscreen on W
 4. Follow the on-screen instructions. If the launcher is running, the installer asks to restart it.
 5. Launch Minecraft and look for the MacScreen popup in the top-left corner
 
-The installer copies Toolscreen and [LibLogger](https://github.com/jojoe77777/Toolscreen/tree/main/liblogger) to `~/.config/toolscreen/dlls` and sets the instance's wrapper command (Settings → Custom commands) to `/usr/bin/env DYLD_INSERT_LIBRARIES=<liblogger.dylib>:<Toolscreen.dylib>`, so the game starts with both injected, LibLogger first. This is the macOS counterpart of the DLL injection the Windows installer sets up. The instance's previous custom commands are saved so **Uninstall** can put them back.
+The installer copies Toolscreen and [LibLogger](https://github.com/jojoe77777/Toolscreen/tree/main/liblogger) to `~/.config/toolscreen/dlls` and sets the instance's wrapper command (Settings → Custom commands) to `/usr/bin/env DYLD_INSERT_LIBRARIES=<liblogger.dylib>:<Toolscreen.dylib>`. The game then loads LibLogger first and Toolscreen second, like the Windows injector does. Your old custom commands are saved and put back when you uninstall.
 
-It also copies the `.jar` to `~/.config/toolscreen/MacScreen.jar` and makes it the instance's pre-launch command. Before each launch it runs the pre-launch command you already had, then checks this repository's latest release and offers to update, like Toolscreen's updater on Windows. An update is installed before the game starts, so that launch already uses it.
+It also copies the `.jar` to `~/.config/toolscreen/MacScreen.jar` and adds it to the instance's pre-launch command. When you launch the game, it runs your own pre-launch command (if you have one), then checks for a new MacScreen release and asks if you want to update.
 
 ## Configuration
 
@@ -63,7 +64,7 @@ Double-click the installer `.jar` in the instance folder and select **Uninstall*
 
 ## Reporting problems
 
-Report problems with the macOS port in this repository's [issues](https://github.com/Woblu/MacScreen/issues), not in the Toolscreen Discord. If you're testing MacScreen, [TESTING.md](TESTING.md) lists what to test and the known problems. Include:
+Report problems with the macOS port in this repository's [issues](https://github.com/Woblu/MacScreen/issues), not in the Toolscreen Discord. If you're testing, see [TESTING.md](TESTING.md). Include:
 
 - The MacScreen version (the title of the settings window)
 - Your Mac (Apple Silicon or Intel) and macOS version

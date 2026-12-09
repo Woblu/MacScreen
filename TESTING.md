@@ -1,51 +1,47 @@
 # Testing MacScreen
 
-This is for people testing the macOS port. You can do all of it on your own.
+Thanks for testing! MacScreen is not approved by speedrun.com or MCSR Ranked, so don't use it for runs you submit or in ranked matches.
 
-MacScreen is not approved by speedrun.com or MCSR Ranked, so don't use it for runs you submit or in ranked matches.
+## Setup
 
-## Setting up
+1. Install the latest release (see [Installing](README.md#installing)). If you don't want it on your main instance, right-click the instance in Prism and click **Copy**, then install it on the copy.
+2. Launch the game. The MacScreen popup should show up in the top left.
+3. Press <kbd>Ctrl</kbd> + <kbd>I</kbd> in fullscreen to open the settings. The version is in the window title.
 
-1. Install the latest release as described in [Installing](README.md#installing). If you don't want MacScreen on your main instance, test on a copy (in Prism Launcher, right-click the instance → **Copy**).
-2. Launch Minecraft. The MacScreen popup shows in the top-left corner.
-3. Press <kbd>Ctrl</kbd> + <kbd>I</kbd> in fullscreen to open the settings. The window title shows the version you're on.
-
-When a new version is released, a window offers it the next time you launch the game. Click **Update** and the game starts on the new version. If you click **Not now**, it asks again on the next launch. If you installed 1.5.2-macos.3 or older, run the newest `.jar` once by hand to get the updater.
+New versions are offered when you launch the game. If you're on 1.5.2-macos.3 or older, download the latest .jar and run it once by hand.
 
 ## What to test
 
-MacScreen should work the same as Toolscreen on Windows, apart from the [differences listed in the README](README.md#differences-from-windows). Anything else that works differently is a bug. Try what you would use in a run:
+Everything should work the same as Toolscreen on Windows, except for the [differences listed in the README](README.md#differences-from-windows). If something works differently, report it.
 
-- Switching modes (Thin, Wide, EyeZoom, Fullscreen and your own) with hotkeys
+- Switching modes with hotkeys (Thin, Wide, EyeZoom, Fullscreen and custom modes)
 - EyeZoom
 - Mirrors
-- Image overlays and window overlays (for example Ninjabrain Bot)
-- Key rebinds and the sensitivity hotkeys
-- The settings window: opening, closing, clicking and typing in it
-- The startup indicator set to **None**
+- Image overlays and window overlays (e.g. Ninjabrain Bot)
+- Key rebinds and sensitivity hotkeys
+- The settings window
+- Startup indicator set to None
 - Your usual mods, other Minecraft versions, a second monitor
-- Updating, and **Uninstall** (your old custom commands should come back)
+- Updating and uninstalling
 
-## Known problems
+## Known issues
 
-As of 1.5.2-macos.5:
+- RetiNO doesn't lower the resolution. If you use RetiNO, please send your MacScreen log (`~/.config/toolscreen/logs/latest.log`).
+- The cursor sometimes can't move to the left side of the screen. A video of it would help.
 
-- RetiNO doesn't lower the resolution while MacScreen is installed. If you use RetiNO, send `~/.config/toolscreen/logs/latest.log` from 1.5.2-macos.4 or newer.
-- Sometimes the cursor can't move to the left side of the screen. A video and `latest.log` from when it happens would help.
+## Reporting bugs
 
-## Reporting a problem
+Check the [issues](https://github.com/Woblu/MacScreen/issues) first in case it's already been reported. If it hasn't, open a new issue and fill in the form.
 
-Check the [issues](https://github.com/Woblu/MacScreen/issues) first. If your problem is already there, add your logs to it. If not, open a new issue with what's listed in [Reporting problems](README.md#reporting-problems).
+You can record your screen with <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>5</kbd>.
 
-A short video often shows the problem better than a description. Press <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>5</kbd> to record your screen.
+## If the game won't launch
 
-## If the game won't start
+Double click the MacScreen .jar in the instance folder and click **Uninstall**. This puts your old custom commands back.
 
-Double-click the MacScreen `.jar` in the instance folder and click **Uninstall**. This puts back the custom commands the instance had before.
+If that doesn't work, right-click the instance in Prism and go to **Edit** → **Settings** → **Custom commands**:
 
-If that doesn't work, remove MacScreen from the instance by hand. In Prism Launcher, right-click the instance → **Edit** → **Settings** → **Custom commands**:
+- Clear the **Wrapper command**
+- In the **Pre-launch command**, delete everything from `"$INST_JAVA" -jar` up to `--prelaunch`. Keep anything after it, that's your own command.
 
-- Clear the **Wrapper command**.
-- In the **Pre-launch command**, delete the part that starts with `"$INST_JAVA" -jar` and ends with `MacScreen.jar" --prelaunch`. Keep anything after it, which is your own command.
-
-Then report it with the game log.
+Then open an issue with your game log.
