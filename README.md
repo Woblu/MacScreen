@@ -63,9 +63,10 @@ Double-click the installer `.jar` in the instance folder and select **Uninstall*
 
 ## Reporting problems
 
-Report problems with the macOS port in this repository's issues, not in the Toolscreen Discord. Include:
+Report problems with the macOS port in this repository's [issues](https://github.com/Woblu/MacScreen/issues), not in the Toolscreen Discord. If you're testing MacScreen, [TESTING.md](TESTING.md) lists what to test and the known problems. Include:
 
 - The MacScreen version (the title of the settings window)
+- Your Mac (Apple Silicon or Intel) and macOS version
 - What you did right before the problem, and whether it happens every time
 - `~/.config/toolscreen/logs/latest.log` (in Finder, press <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> and paste the path)
 - The game log: in Prism Launcher, open the instance's **Minecraft Log** and click **Upload**

@@ -24,18 +24,17 @@ body:
   - type: input
     id: toolscreen-version
     attributes:
-      label: Toolscreen version
-      placeholder: "e.g. 1.2.3"
+      label: MacScreen version
+      description: The title of the settings window.
+      placeholder: "e.g. 1.5.2-macos.5"
     validations:
       required: true
 
-  - type: dropdown
+  - type: input
     id: os
     attributes:
-      label: OS
-      options:
-        - Windows 11
-        - Windows 10
+      label: macOS version
+      placeholder: "e.g. macOS 15.1"
     validations:
       required: true
 

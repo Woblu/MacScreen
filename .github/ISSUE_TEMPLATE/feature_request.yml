@@ -1,17 +1,17 @@
 name: Feature Request
-description: Suggest a new feature or improvement for Toolscreen
+description: Suggest a new feature or improvement for MacScreen
 labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Have an idea to make Toolscreen better? Fill out the form below.
+        Have an idea to make MacScreen better? Fill out the form below.
 
   - type: dropdown
     id: area
     attributes:
       label: Area
-      description: Which part of Toolscreen does this relate to?
+      description: Which part of MacScreen does this relate to?
       options:
         - Screen mirroring
         - Overlay / GUI
